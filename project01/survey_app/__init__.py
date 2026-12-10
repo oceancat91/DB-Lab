@@ -1,1 +1,0 @@
-"""MongoDB questionnaire application package."""
